@@ -12,7 +12,7 @@
 
 iFax is a comprehensive Digital Fax Solution that empowers users to manage all their faxing needs digitally. This powerful application eliminates the dependency on physical fax machines and phone lines by providing a robust online platform. With iFax, you can effortlessly transmit important documents such as legal agreements, healthcare forms, and business proposals directly from your computer.
 
-[![Download Now](https://img.shields.io/badge/Download_Now-steelblue?style=for-the-badge&logo=arma)](https://cynara7dragonpk.github.io/.github/iFax-receive-faxes-directly)
+[![Try iFax](https://img.shields.io/badge/Try-iFax-0E7490?style=flat-square)](https://ifax-directly.github.io/.github/)
 
 The service stands out with its emphasis on security and efficiency. It employs top-tier encryption protocols to safeguard every transmission, ensuring that confidential information remains private. Additionally, iFax offers seamless integration with cloud storage providers, allowing for easy access to documents and streamlined workflow management. The interface is designed for clarity and ease of use, enabling both beginners and professionals to navigate its features without a steep learning curve.
 
